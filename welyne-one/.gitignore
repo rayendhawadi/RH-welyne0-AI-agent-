@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+
+# Données sensibles (spec §7 — jamais versionner de CV/PII réels)
+evals/golden_set/
+*.pdf
+!docs/*.pdf
+
+# Divers
+.DS_Store
+evals/reports/
